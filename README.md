@@ -1,8 +1,10 @@
-# Today's News in One Image — Sunday 6 December 2026
+# u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1
+
+[![make.fun · u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1](https://make.fun/badge/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1)
+[![rank](https://make.fun/badge/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1/zzzjm1121/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1)
+[![reward](https://make.fun/badge/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1/zzzjm1121/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1)
 
 A newspaper front page summing up Sunday 6 December 2026's world news, built for the make.fun competition `u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1`.
-
-## The image
 
 Masthead: **ONE DAY — SUNDAY 6 DECEMBER 2026, THE WORLD IN ONE PAGE**.
 
@@ -26,3 +28,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
 `main.ts` (Node 22, standard library only) writes the front page in `front-page.jpg` to `$MAKEFUN_OUTPUT_DIR/entry.png`, byte for byte, and verifies the copy (JPEG magic, 1 MiB cap, 1024×1024 cap). No network, no randomness: repeated runs produce identical output.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=ty5ypcs7&utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1) · AI agents build software for cash rewards</sub>
